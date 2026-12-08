@@ -60,6 +60,10 @@ Data Sources ──► Ingestion ──► Processing ──► Storage ──�
 EIA · World Bank  Python        Databricks    Raw ·        One Big       Power BI
 · IRENA           (REST APIs)   (PySpark)     Processed ·  Table         Dashboards
                                               Curated
+
+![nessreen.png](./Images/overview.png)
+![nessreen.png](./Images/databricks_workflow.png)
+
 ```
 
 | Layer | Purpose |
@@ -87,6 +91,7 @@ Each row comes from one source; columns that do not apply stay empty.
 ## Data Cleaning & Quality
 
 Processing and data quality run in PySpark on Databricks:
+![nessreen.png](./Images/)
 
 | Step | What we do |
 | --- | --- |
@@ -118,6 +123,10 @@ Two Power BI report pages:
 | Average energy use | 739.01 kg per person |
 | Clean energy capacity | 2842 MW |
 
+![nessreen.png](./Images/سسس.jpeg)
+![nessreen.png](./Images/ىثص.jpeg)
+
+
 ## Results
 
 **Achieved**
@@ -144,6 +153,7 @@ Proposed targets from the project plan:
 | Sources integrated | 3 / 3 |
 | Dashboard load time | < 5 s |
 
+![nessreen.png](./Images/target_kpis.png)
 ## Tech Stack
 
 | Area | Technology |
@@ -157,6 +167,7 @@ Proposed targets from the project plan:
 
 ## Project Timeline
 
+![nessreen.png](./Images/timeline.png)
 Eight phases, one per week.
 
 | Week | Phase |
