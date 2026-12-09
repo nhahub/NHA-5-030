@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.env.*
+*.env
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter / Databricks / IDE artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.DS_Store
+
+# Local data, logs, manifests, and SQLite databases
+data/
+raw/
+processed_data/
+bronze_data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Large raw/processed data files (keep sample configs only)
+*.csv
+!config/*.csv
+*.json
+!workflows/*.json
+*.parquet
